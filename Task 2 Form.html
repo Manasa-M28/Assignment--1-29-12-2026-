@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FORM PAGE</title>
+    </head>
+    <body>
+        <center>
+        <form autocomplete="on">
+            <table border="1">
+                <tr>
+                <th colspan="2">
+                    <h1>Employee Registration Form</h1>
+                </th>
+                </tr>
+                <tr>
+                    <th>
+                        <label for="name">Employee Name: </label>
+                    </th>
+                    <td>
+                        <input name="name", id="name",type="text", placeholder="Enter Your Name", required>
+                    </td>
+                </tr>
+                <tr>
+                    <th>
+                        <label for="age">Employee Age: </label>
+                    </th>
+                    <td>
+                        <input id="age", name="age", value="employee age" type="number", min ="21", max ="40", placeholder="Enter Your Age", required>
+                    </td>
+                </tr>
+                <tr>
+                    <th>
+                        <label for ="email">Email: </label>
+                    </th>
+                    <td>
+                        <input name="email", type="email", id="email", placeholder="Enter Your Email", required>
+                    </td>
+                </tr>
+                <tr>
+                    <th>
+                        <label for="number">Phone Number: </label>
+                    </th>
+                    <td>
+                        <input type="tel", id="number" name="number" maxlength="10", placeholder="Enter Your Number", required>
+                    </td>
+                </tr>
+                <tr>
+                    <th>
+                        <label for ="date"> Date Of Joining: </label>
+                    </th>
+                    <td>
+                        <input value="2027-01-10", id="date", type ="date", name ="date", min ="2027-01-10", max="2027-01-18">
+                    </td>
+                </tr>
+                <tr>
+                    <th>
+                        <label> Gender: </label>
+                    </th>
+                    <td>
+                        <input value="male", name="Gender", type="radio" >
+                        <span>Male</span>
+                        <input  value="Female", name="Gender", type="radio" >
+                        <span>Female</span>
+                        <input  value="other", name="Gender", type="radio">
+                        <span>Other</span>
+                        </td>
+                </tr>
+                <tr>
+                    <th>
+                        <label for="Skills">Skills: </label>
+                    </th>
+                    <td>
+                        <input type="checkbox", name="Skills", value="java">
+                        <span>Java</span>
+                        <br>
+                        <input type="checkbox", name="Skills", value="Python">
+                        <span>Python</span>
+                        <br>
+                        <input type="checkbox", name="Skills", value="html">
+                        <span>HTML</span>
+                        <br>
+                        <input type="checkbox", name="Skills", value="sql">
+                        <span>SQL</span>
+                    </td>
+                </tr>
+                <tr>
+                    <th>
+                    <label >Work Mode: </label>
+                    </th>
+                    <td>
+                        <select name="Work Mode">
+                            <option value="select option"> Select Option</option>
+                            <option value="online">Online</option>
+                            <option value="offline">Offline</option>
+                            <option value="hybrid">Hybrid</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <th>
+                        <label>Favourite Color</label>
+                    </th>
+                    <td>
+                        <input type="color",name="color">
+                        </td>
+                    </tr>
+                    <tr>
+                        <th colspan="2">
+                        <button type ="submit">Submit</button>
+                        </th>
+                    </tr>
+            </table>
+        </form>
+        </center>
+    </body>
+</html>
